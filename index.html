@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Podcast You Don't Wanna Listen To</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <style>
+    :root {
+      --bg-dark: #1c1c1c;
+      --bg-light: #f5f5f5;
+      --text-dark: #e8e8e8;
+      --text-light: #333;
+      --accent: #ff5555;
+      --card-bg: #2a2a2a;
+      --max-width: 900px;
+    }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      margin: 0;
+      background: linear-gradient(180deg, var(--bg-light) 0%, var(--bg-dark) 100%);
+      color: var(--text-light);
+      scroll-behavior: smooth;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(28,28,28,0.85);
+      color: var(--text-dark);
+      padding: 0.8rem 2rem;
+      backdrop-filter: blur(8px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+    }
+    header h1 { font-size: 1.2rem; margin: 0; }
+    nav a {
+      color: var(--text-dark);
+      text-decoration: none;
+      margin-left: 1rem;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: var(--accent); }
+    section {
+      padding: 4rem 1.5rem;
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+    section h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      color: var(--accent);
+    }
+    .about p {
+      text-align: center;
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 0 auto;
+      color: var(--text-light);
+    }
+    .episodes {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .episode-card {
+      background: var(--card-bg);
+      color: var(--text-dark);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: transform 0.2s ease;
+    }
+    .episode-card:hover { transform: translateY(-4px); }
+    .blog-post {
+      background: var(--card-bg);
+      color: var(--text-dark);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .contact { text-align: center; }
+    .contact a {
+      display: inline-block;
+      background: var(--accent);
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .contact a:hover { background: #ff7676; }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: var(--text-dark);
+      background: #111;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: var(--bg-dark); color: var(--text-dark); }
+      .about p { color: var(--text-dark); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>The Podcast You Don't Wanna Listen To</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#episodes">Episodes</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <section id="about" class="about">
+    <h2>About</h2>
+    <p><strong>Host:</strong> Andrew<br><br>
+    Didn't think you'd end up here listening to this bunch of nonsense without having realized you did actually want to listen, did ya?</p>
+  </section>
+  <section id="episodes">
+    <h2>Episodes</h2>
+    <div class="episodes">
+      <div class="episode-card">
+        <h3>Episode 1: Placeholder Title</h3>
+        <p>A teaser of what’s to come — episode description goes here.</p>
+        <div style="background:#444; height:100px; border-radius:8px; display:flex; align-items:center; justify-content:center; color:#ccc;">[Audio Player Placeholder]</div>
+      </div>
+      <div class="episode-card">
+        <h3>Episode 2: Another Placeholder</h3>
+        <p>Another bit of delightful nonsense you didn’t know you needed.</p>
+        <div style="background:#444; height:100px; border-radius:8px; display:flex; align-items:center; justify-content:center; color:#ccc;">[Audio Player Placeholder]</div>
+      </div>
+    </div>
+  </section>
+  <section id="blog">
+    <h2>Blog</h2>
+    <div class="blog-post">
+      <h3>Welcome to the Blog</h3>
+      <p>This is where I’ll drop thoughts, behind-the-scenes stories, or random ramblings. Stay tuned.</p>
+    </div>
+  </section>
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Want to reach out? Drop me an email below.</p>
+    <a href="mailto:andrew@example.com">Email Andrew</a>
+  </section>
+  <footer><p>© 2025 The Podcast You Don't Wanna Listen To. All rights reserved.</p></footer>
+</body>
+</html>
